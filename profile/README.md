@@ -1,7 +1,8 @@
 # Last-Mile Campus Delivery Robot · Purdue University Northwest
 
-A student team building a small delivery cart, two driven wheels and two casters, that carries food, school supplies and parcels
-between buildings on the PNW Hammond campus. First route: **Student Union and Library → Calumet Hall**.
+A student team building a small delivery cart that carries food, school supplies and parcels between buildings on the PNW Hammond campus. First route: **Student Union and Library → Calumet Hall**.
+The cart has two driven wheels, two casters at the back and two small wheels in front that keep it from tipping. The design
+is current but not ready to build, and no cart exists yet.
 MVP by May 2027: autonomous driving on one route plus adaptive, time-sensitive rerouting.
 
 | Repo | What it is |
