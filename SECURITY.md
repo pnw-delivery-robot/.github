@@ -5,4 +5,4 @@
 - A leaked secret is **rotated first**, cleaned from history second.
 - Secrets never go in git. Real values live in the team Discord's private resources channel; the repo has
   `.env.example` files with dummy values.
-- CI runs gitleaks on every PR; GitHub secret scanning and push protection are on for the org.
+- CI runs gitleaks on every PR in `campus-delivery-robot`; the other repos have no CI yet. GitHub secret scanning and push protection are on for the org.
